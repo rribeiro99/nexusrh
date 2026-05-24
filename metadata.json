@@ -1,6 +1,6 @@
 {
-  "name": "Nexus RH - Gestão Inteligente 1.0 - VUFT",
-  "description": "Uma plataforma de RH abrangente com insights baseados em IA, pipelines de recrutamento e gestão de desempenho.",
+  "name": "BarberFlow - Agendamento Inteligente para Barbearias",
+  "description": "App premium de agendamento para barbearias com dark mode, fluxo de 3 etapas, fila em tempo real, feed de cortes, programa de fidelidade e dashboard do proprietário.",
   "requestFramePermissions": [
     "camera",
     "microphone"
