@@ -9,7 +9,9 @@ interface Props {
   onNavigate: (v: AppView) => void;
 }
 
-const ClientTabs = [
+type Tab = { view: AppView; icon: React.FC<React.SVGProps<SVGSVGElement>>; label: string; main?: boolean };
+
+const ClientTabs: Tab[] = [
   { view: AppView.HOME, icon: Icons.Home, label: 'Início' },
   { view: AppView.FEED, icon: Icons.Grid, label: 'Feed' },
   { view: AppView.BOOKING, icon: Icons.Scissors, label: 'Agendar', main: true },
@@ -17,7 +19,7 @@ const ClientTabs = [
   { view: AppView.PROFILE, icon: Icons.User, label: 'Perfil' },
 ];
 
-const OwnerTabs = [
+const OwnerTabs: Tab[] = [
   { view: AppView.OWNER_DASHBOARD, icon: Icons.BarChart, label: 'Dashboard' },
   { view: AppView.TEAM, icon: Icons.Users, label: 'Equipe' },
   { view: AppView.FINANCIAL, icon: Icons.DollarSign, label: 'Financeiro' },
